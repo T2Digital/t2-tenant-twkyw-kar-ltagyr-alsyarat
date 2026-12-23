@@ -1,8 +1,77 @@
 {
-  "slug": "master-key-car-rental",
-  "id": "master_key_car_rental",
-  "name": "ماستر كي لتأجير السيارات",
-  "slogan": "إدارة الأسطول وعقود الإيجار الرسمية والحجوزات",
-  "businessType": "تأجير السيارات والليموزين",
-  "primaryColor": "#f59e0b"
+  "id": "twkyw-kar-ltagyr-alsyarat",
+  "brandId": "twkyw-kar-ltagyr-alsyarat",
+  "slug": "twkyw-kar-ltagyr-alsyarat",
+  "name": "طوكيو كار لتأجير السيارات",
+  "slogan": "اختيارك الأفضل لـ تأجير سيارات ونقليات في مصر بأعلى ضمان",
+  "logoUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20256%20256%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%2306b6d4%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230f172a%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22256%22%20height%3D%22256%22%20rx%3D%2256%22%20fill%3D%22url(%23g)%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22Cairo%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%22112%22%20fill%3D%22%23ffffff%22%3E%D8%B7%3C%2Ftext%3E%3C%2Fsvg%3E",
+  "phone": "01013373634",
+  "whatsapp": "01013373634",
+  "adminEmail": "owner@twkyw-kar-ltagyr-alsyarat.t2.app",
+  "primaryColor": "#06b6d4",
+  "accentColor": "#f59e0b",
+  "commercialRegister": "",
+  "taxCardNumber": "",
+  "enableCash": true,
+  "productsCatalog": [
+    {
+      "id": "srv_1",
+      "name": "تأجير سيارة سيدان اقتصادية يومياً",
+      "price": "1200 ج.م",
+      "description": "سيارة اقتصادية حديثة ومكيفة مناسبة للتنقلات داخل المدن بأفضل الأسعار اليومية.",
+      "imageUrl": "https://i.ibb.co/sJzMfZFq/32691fb92011.jpg",
+      "images": [
+        "https://i.ibb.co/sJzMfZFq/32691fb92011.jpg"
+      ]
+    },
+    {
+      "id": "srv_2",
+      "name": "تأجير سيارة دفع رباعي عائلية",
+      "price": "3500 ج.م",
+      "description": "سيارة دفع رباعي فسيحة ومريحة للرحلات الطويلة والسفر مع العائلة بكل أمان.",
+      "imageUrl": "https://i.ibb.co/HpnBQWMN/97c798dc5eea.jpg",
+      "images": [
+        "https://i.ibb.co/HpnBQWMN/97c798dc5eea.jpg"
+      ]
+    },
+    {
+      "id": "srv_3",
+      "name": "خدمة استقبال وتوصيل المطار",
+      "price": "1800 ج.م",
+      "description": "استقبال من المطار وتوصيل مباشر بأحدث السيارات مع سائق محترف ومواعيد دقيقة.",
+      "imageUrl": "https://i.ibb.co/XksCQt3W/7ee3eb8b044c.jpg",
+      "images": [
+        "https://i.ibb.co/XksCQt3W/7ee3eb8b044c.jpg"
+      ]
+    },
+    {
+      "id": "srv_4",
+      "name": "تأجير سيارة زفاف فاخرة مع سائق",
+      "price": "5000 ج.م",
+      "description": "سيارة فاخرة لت-زف بها في ليلة العمر، تشمل الزينة وسائق خاص طوال مدة الخدمة.",
+      "imageUrl": "https://i.ibb.co/s9CxdQvy/fe29ca95aacc.jpg",
+      "images": [
+        "https://i.ibb.co/s9CxdQvy/fe29ca95aacc.jpg"
+      ]
+    },
+    {
+      "id": "srv_5",
+      "name": "تأجير باص ميني فان للرحلات والجماعات",
+      "price": "4500 ج.م",
+      "description": "باص مكيف يتسع لعدة أفراد، مثالي لرحلات العمل أو التنقلات الجماعية السياحية."
+    },
+    {
+      "id": "srv_6",
+      "name": "عقد تأجير شهري للشركات والأفراد",
+      "price": "25000 ج.م",
+      "description": "باقة تأجير شهرية اقتصادية تشمل الصيانة الدورية وتأمين شامل لراحة بالك.",
+      "imageUrl": "https://i.ibb.co/1jtD9BT/f0577fe70599.jpg",
+      "images": [
+        "https://i.ibb.co/1jtD9BT/f0577fe70599.jpg"
+      ]
+    }
+  ],
+  "templateId": "master_key_car_rental",
+  "appTemplate": "car_rental",
+  "ezZelApiBase": "https://t2os.app"
 }
